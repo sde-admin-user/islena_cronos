@@ -1,0 +1,7 @@
+{
+  "name": "cronos",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
