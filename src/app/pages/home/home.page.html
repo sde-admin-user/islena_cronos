@@ -1,0 +1,50 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title align-text-center>
+      <h2>
+        Control de Entradas y Salidas - PEAJE ESCAZU -
+      </h2>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-list>
+      <ion-grid fixed>
+        <ion-row>
+          <ion-col size="6">
+            <ion-card button="true" (click)="entrada()" mode="ios" class="ion-align-items-center">
+              <img class="centrar" src="../../../assets/icon/login250x250.png"/>
+              <ion-card-header color="light">
+                <ion-card-title class="ion-text-center">Entrada</ion-card-title>
+              </ion-card-header>
+            </ion-card>
+          </ion-col>
+          <ion-col size="6">
+            <ion-card button="true" (click)="salida()" mode="ios">
+              <img class="centrar" src="../../../assets/icon/logout250x250.png" />
+              <ion-card-header color="light">
+                <ion-card-title class="ion-text-center">Salida</ion-card-title>
+              </ion-card-header>
+            </ion-card>
+          </ion-col>
+        </ion-row>
+        <ion-row>
+          <ion-col size="12">
+            <div>
+              <img class="centrar" src="../../../assets/icon/globalvia-logo.jpeg" />
+            </div>
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+  </ion-list>
+  
+
+  
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar color="success">
+    <ion-title></ion-title>
+  </ion-toolbar>
+</ion-footer>
